@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects – Joseph McCormish</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html" class="logo"><img src="logo.png" alt="Logo"></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+    </ul>
+    <div class="mobile-menu">Menu</div>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <h2>Featured Projects</h2>
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:2rem;">
+      
+      <div class="card">
+        <h3 style="color:#39ff14;">Shop Class Projects</h3>
+        <p>Projects I have created in my shop class:</p>
+		<p> Rocket Stove, Hammer, Tool Box, Coat Rack made by forging Railroad Spikes, etc.</p>
+        <p style="margin:1rem 0; color:#888;"><strong></strong> </p>
+        <a href="#" target="_blank" class="btn" style="display:inline-block; padding:10px 20px; font-size:0.9rem;">Live Demo</a>
+        <a href="#" target="_blank" style="margin-left:1rem; color:#39ff14;">GitHub →</a>
+      </div>
+
+      <div class="card">
+        <h3 style="color:#39ff14;">Home Projects</h3>
+        <p></p>
+        <p style="margin:1rem 0; color:#888;"><strong>Some Other things I have made and some Accopmplishments of mine:</strong> </p>
+        <a href="#" target="_blank" class="btn" style="display:inline-block; padding:10px 20px; font-size:0.9rem;">View Demo</a>
+      </div>
+
+      <div class="card">
+        <h3 style="color:#39ff14;">Other</h3>
+        <p></p>
+        <p style="margin:1rem 0; color:#888;"><strong>Work Experience:</strong></p>
+        <p> Job Shadowed a Steam Fitter</p>
+		<p> Worked in Landscaping</p>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="social-links">
+    <a href="https://linkedin.com/in/yourprofile"><i class="fab fa-linkedin"></i></a>
+    <a href="https://github.com/yourusername"><i class="fab fa-github"></i></a>
+  </div>
+  <p>© 2025 Your Name</p>
+</footer>
+
+<script>
+  document.querySelector('.mobile-menu').addEventListener('click',()=> {
+    document.querySelector('.nav-links').classList.toggle('active');
+  });
+</script>
+</body>
+</html>

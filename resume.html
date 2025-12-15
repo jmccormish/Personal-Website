@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume – Your Name</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html" class="logo"><img src="logo.png" alt="Logo"></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="resume.html" class="active">Resume</a></li>
+      <li><a href="projects.html">Projects</a></li>
+    </ul>
+    <div class="mobile-menu">Menu</div>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <h2>Experience</h2>
+
+    <div class="card" style="margin-bottom:2rem;">
+      <h3 style="color:#39ff14; font-size:1.6rem;">Landscaping</h3>
+      <p style="color:#aaa;"></p>
+      <ul style="margin-top:1rem; color:#ccc;">
+        <li>Worked Landscaping over a summer, had great experience with physical labor and learned great colaboration skills with coworkers.</li>
+      </ul>
+    </div>
+
+    <div class="card" style="margin-bottom:2rem;">
+      <h3 style="color:#39ff14; font-size:1.6rem;">Job Shadowing and Welding Experience</h3>
+      <p style="color:#aaa;"></p>
+      <ul style="margin-top:1rem; color:#ccc;">
+        <li>Job Shadowed a Steamfitter and did research on the career</li>
+        <li>Interviewed while on the jobsite</li>
+      </ul>
+    </div>
+
+    <h2 style="margin-top:4rem;">Education</h2>
+    <div class="card">
+      <h3 style="color:#39ff14; font-size:1.6rem;">High School Graduate</h3>
+      <p style="color:#aaa;">Riverside Beaver County School District • Graduate of the class of 2026</p>
+    </div>
+
+    <div style="text-align:center; margin-top:3rem;">
+      <a href="resume.pdf" class="btn" download>Download Full Resume (PDF)</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="social-links">
+    <a href="https://linkedin.com/in/yourprofile"><i class="fab fa-linkedin"></i></a>
+    <a href="https://github.com/yourusername"><i class="fab fa-github"></i></a>
+  </div>
+  <p>© 2025 Your Name</p>
+</footer>
+
+<script>
+  document.querySelector('.mobile-menu').addEventListener('click',()=> {
+    document.querySelector('.nav-links').classList.toggle('active');
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joseph McCormish</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html" class="logo"><img src="logo.png" alt="Logo"></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="projects.html">Projects</a></li>
+    </ul>
+    <div class="mobile-menu">Menu</div>
+  </nav>
+</header>
+
+<main>
+  <section style="min-height:calc(100vh - 90px); display:flex; align-items:center; justify-content:center; text-align:center;">
+    <div>
+      <h1 style="background:linear-gradient(90deg,#39ff14,#00ff9d); -webkit-background-clip:text; -webkit-text-fill-color:transparent; margin-bottom:0.5rem;">
+        Joseph McCormish
+      </h1>
+      <p style="font-size:1.8rem; color:#aaa; margin:1rem 0;">
+        Graduate from Riverside Beaver County High School
+      </p>
+      <p style="font-size:1.3rem; max-width:700px; margin:2rem auto; color:#888;">
+		
+      </p>
+
+      <!-- CONTACT INFO SECTION -->
+      <div style="margin:3rem 0; padding:2rem; background:#111; border-radius:16px; border:1px solid #222; max-width:600px; margin-left:auto; margin-right:auto;">
+        <p style="color:#39ff14; font-size:1.4rem; margin-bottom:1rem;">Get in touch</p>
+        <p><i class="fas fa-envelope" style="color:#39ff14;"></i> <a href="mailto:josephmccormish@gmail">josephmccormish@gmail.com</a></p>
+        <p><i class="fas fa-phone" style="color:#39ff14;"></i> +1 (724) 487-8628</p>
+      </div>
+
+      <div style="margin-top:2rem;">
+        <a href="contact.html" class="btn">Send Message</a>
+        <a href="resume.pdf" class="btn btn-outline" style="margin-left:1rem;" download>Download Resume</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="social-links">
+    <a href="https://linkedin.com/in/yourprofile"><i class="fab fa-linkedin"></i></a>
+    <a href="https://github.com/yourusername"><i class="fab fa-github"></i></a>
+    <a href="mailto:your.email@gmail.com"><i class="fas fa-envelope"></i></a>
+  </div>
+  <p>© 2025 Your Name</p>
+</footer>
+
+<script>
+  document.querySelector('.mobile-menu').addEventListener('click',()=> {
+    document.querySelector('.nav-links').classList.toggle('active');
+  });
+</script>
+</body>
+</html>
